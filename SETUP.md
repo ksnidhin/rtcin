@@ -114,5 +114,5 @@ Vercel provides lightning-fast edge hosting, which is perfect for the Next.js st
 ---
 
 ## 🔒 Security & Operations
-- **Admin Access**: Protect your Admin Console key (`88875` or `rtc2026`). Do not share this key.
+- **Admin Access**: Protect your Admin Console key ,Do not share this key.
 - **Data Backups**: Since your catalog is stored in `watches.json` on Render's persistent disk, it is recommended to periodically download the file via a custom endpoint or SSH if you upgrade your Render plan, ensuring you have local backups of your inventory.
